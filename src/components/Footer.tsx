@@ -77,14 +77,14 @@ export function Footer() {
           </div>
         </motion.div>
 
-        {/* Middle 4-Column Directory with Staggered Reveal */}
-        <div className="py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8">
+        {/* Middle 4-Column Directory: Crisp 2-col phone | 3-col tablet | 12-col laptop (unchanged) */}
+        <div className="py-8 lg:py-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-12 gap-x-6 gap-y-8 lg:gap-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5, delay: 0.04, ease: EASE }}
-            className="lg:col-span-5"
+            className="col-span-2 sm:col-span-3 lg:col-span-5"
           >
             <h3 className="font-display text-[13px] font-bold text-white border-b border-white/15 pb-2.5 mb-4">
               About The CIO Mogul
@@ -113,7 +113,7 @@ export function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5, delay: 0.12, ease: EASE }}
-            className="lg:col-span-2"
+            className="col-span-1 lg:col-span-2"
           >
             <h3 className="font-display text-[13px] font-bold text-white border-b border-white/15 pb-2.5 mb-4">
               Sections
@@ -137,7 +137,7 @@ export function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5, delay: 0.2, ease: EASE }}
-            className="lg:col-span-3"
+            className="col-span-1 lg:col-span-3"
           >
             <h3 className="font-display text-[13px] font-bold text-white border-b border-white/15 pb-2.5 mb-4">
               Network &amp; Media
@@ -161,7 +161,7 @@ export function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5, delay: 0.28, ease: EASE }}
-            className="lg:col-span-2"
+            className="col-span-2 sm:col-span-1 lg:col-span-2"
           >
             <h3 className="font-display text-[13px] font-bold text-white border-b border-white/15 pb-2.5 mb-4">
               Quick Links

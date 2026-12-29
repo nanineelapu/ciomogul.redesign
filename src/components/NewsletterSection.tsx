@@ -20,7 +20,7 @@ export function NewsletterSection() {
   return (
     <section
       id="newsletter"
-      className="relative bg-obsidian py-14 lg:py-16 text-white scroll-mt-16 overflow-x-clip"
+      className="relative bg-obsidian py-10 sm:py-12 lg:py-16 text-white scroll-mt-16 overflow-x-clip"
     >
       {/* Animated gold top rule expanding outward from center */}
       <motion.span

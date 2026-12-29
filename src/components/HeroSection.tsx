@@ -231,20 +231,14 @@ export function HeroSection() {
   return (
     <section
       aria-label="Global night-Earth network hero with featured story carousel"
-      className="relative w-full h-[540px] sm:h-[560px] lg:h-[590px] overflow-hidden bg-[#050912] border-b-2 border-gold"
+      className="relative w-full h-auto lg:h-[590px] flex flex-col lg:block overflow-hidden bg-[#050912] border-b-2 border-gold"
     >
-      {/* SEAMLESS SVG STAGE anchored right 72% with cropped empty Pacific so USA shines clearly */}
+      {/* Mobile/Tablet: Stacked clean uncropped globe above card | Desktop (lg+): Unchanged right 72% masked layer */}
       <motion.div
         initial={{ scale: 1.01 }}
         animate={{ scale: [1.01, 1.03, 1.01] }}
         transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}
-        style={{
-          WebkitMaskImage:
-            'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.45) 8%, #000 18%, #000 100%)',
-          maskImage:
-            'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.45) 8%, #000 18%, #000 100%)',
-        }}
-        className="absolute inset-y-0 right-0 w-full lg:w-[72%] h-full overflow-hidden"
+        className="relative w-full aspect-[16/9] max-h-[260px] sm:max-h-[360px] lg:max-h-none lg:aspect-auto lg:absolute lg:inset-y-0 lg:right-0 lg:w-[72%] lg:h-full overflow-hidden lg:[mask-image:linear-gradient(to_right,transparent_0%,rgba(0,0,0,0.45)_8%,#000_18%,#000_100%)] lg:[-webkit-mask-image:linear-gradient(to_right,transparent_0%,rgba(0,0,0,0.45)_8%,#000_18%,#000_100%)]"
       >
         <svg
           viewBox="120 0 1480 900"
@@ -421,15 +415,15 @@ export function HeroSection() {
       </motion.div>
 
       {/* Top-Right Compact Global Readership Stamp */}
-      <div className="hidden sm:flex items-center absolute top-5 right-6 lg:right-10 z-20">
-        <span className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-white/90">
+      <div className="flex items-center absolute top-3 right-3 sm:top-4 sm:right-5 lg:top-5 lg:right-10 z-20">
+        <span className="text-[9px] sm:text-[10px] font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/90">
           Global Network · {homeStats.countries}+ Countries
         </span>
       </div>
 
-      {/* Left Foreground: Sleek Translucent Obsidian Carousel Card leaving USA 100% clear */}
-      <div className="relative z-20 h-full w-full px-4 sm:px-6 lg:pl-6 flex flex-col justify-center">
-        <div className="w-full max-w-[444px] bg-[#08111F]/88 backdrop-blur-md border border-white/15 shadow-[0_30px_85px_rgba(0,0,0,0.88)] overflow-hidden">
+      {/* Foreground Carousel: Full-width stacked on mobile/tablet | Unchanged left lane on desktop (lg+) */}
+      <div className="relative z-20 h-auto lg:h-full w-full px-4 sm:px-6 lg:pl-6 py-5 sm:py-6 lg:py-0 flex flex-col justify-center items-center lg:items-start">
+        <div className="w-full max-w-[540px] lg:max-w-[444px] bg-[#08111F]/88 backdrop-blur-md border border-white/15 shadow-[0_30px_85px_rgba(0,0,0,0.88)] overflow-hidden">
           <div
             className="flex transition-transform duration-700 ease-out"
             style={{ transform: `translateX(-${activeIndex * 100}%)` }}
@@ -482,7 +476,7 @@ export function HeroSection() {
         </div>
 
         {/* Sleek Docked Arrow Controls + Progress Indicators */}
-        <div className="mt-4 flex items-center gap-4">
+        <div className="mt-4 w-full max-w-[540px] lg:max-w-[444px] flex items-center justify-between lg:justify-start gap-4">
           <div className="flex items-center gap-2">
             <button
               type="button"

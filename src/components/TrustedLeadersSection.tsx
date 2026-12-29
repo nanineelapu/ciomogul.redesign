@@ -15,7 +15,7 @@ export function TrustedLeadersSection() {
     <section
       id="partners-vendors"
       aria-label="Trusted by Industry Leaders"
-      className="bg-white border-t border-borderLight py-7 lg:py-8 scroll-mt-16 overflow-x-clip"
+      className="bg-white border-t border-borderLight py-6 sm:py-7 lg:py-8 scroll-mt-16 overflow-x-clip"
     >
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -66,7 +66,7 @@ export function TrustedLeadersSection() {
                 delay: idx * 0.06,
                 ease: EASE,
               }}
-              className="relative bg-white hover:bg-ivoryBg h-[92px] px-3 py-3 flex flex-col items-center justify-center gap-2 transition-colors group"
+              className="relative bg-white hover:bg-ivoryBg h-[84px] lg:h-[92px] px-2.5 lg:px-3 py-2.5 lg:py-3 flex flex-col items-center justify-center gap-1.5 lg:gap-2 transition-colors group"
             >
               <ArrowUpRight
                 aria-hidden="true"

@@ -59,12 +59,12 @@ export function Header() {
         id="top"
         className="sticky top-0 lg:static z-50 lg:z-40 bg-[#0B1A2E] text-white border-b border-white/15"
       >
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[76px] grid grid-cols-3 items-center gap-4">
-          <div className="flex items-center gap-2">
+        <div className="max-w-[1280px] mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 lg:h-[76px] flex items-center justify-between lg:grid lg:grid-cols-3 gap-2 sm:gap-4">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={() => setMenuOpen((prev) => !prev)}
-              className="lg:hidden inline-flex items-center justify-center w-9 h-9 border border-white/20 bg-obsidian/50 text-white hover:border-gold"
+              className="lg:hidden inline-flex items-center justify-center w-9 h-9 border border-white/20 bg-obsidian/50 text-white hover:border-gold shrink-0"
               aria-label="Toggle menu"
             >
               {menuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
@@ -72,27 +72,28 @@ export function Header() {
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2.5 bg-obsidian/55 hover:bg-obsidian border border-white/20 px-4 sm:px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/95 hover:border-gold transition-colors"
+              aria-label="Search"
+              className="inline-flex items-center gap-2 bg-obsidian/55 hover:bg-obsidian border border-white/20 px-2.5 sm:px-4 lg:px-5 h-9 lg:h-auto lg:py-2.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/95 hover:border-gold transition-colors shrink-0"
             >
               <Search className="w-3.5 h-3.5 text-gold" />
               <span className="hidden sm:inline">Search</span>
             </button>
           </div>
 
-          <div className="flex justify-center">
+          <div className="flex justify-center min-w-0 px-1">
             <a href="#top" className="inline-flex items-center" aria-label="The CIO Mogul Home">
               <img
                 src="/CIO-Mogul-Typo-Black-Cropped.png"
                 alt="CIO Mogul"
-                className="h-7 sm:h-9 w-auto brightness-0 invert"
+                className="h-6 sm:h-8 lg:h-9 w-auto brightness-0 invert"
               />
             </a>
           </div>
 
-          <div className="flex justify-end">
+          <div className="flex justify-end shrink-0">
             <a
               href="#newsletter"
-              className="inline-flex items-center justify-center bg-gold hover:bg-goldHover text-obsidian px-5 sm:px-7 py-2.5 text-[11px] font-extrabold uppercase tracking-[0.14em] transition-colors"
+              className="inline-flex items-center justify-center bg-gold hover:bg-goldHover text-obsidian px-3 sm:px-5 lg:px-7 h-9 lg:h-auto lg:py-2.5 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-[0.12em] sm:tracking-[0.14em] transition-colors whitespace-nowrap"
             >
               Subscribe
             </a>
